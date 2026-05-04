@@ -28,8 +28,9 @@ buildNumber.properties
 *.zip
 *.tar.gz
 
-# Logs
+# Logs (except test results)
 *.log
+!test-results.log
 
 # Test coverage
 coverage/
